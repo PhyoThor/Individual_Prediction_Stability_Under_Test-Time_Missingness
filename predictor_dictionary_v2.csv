@@ -1,0 +1,8 @@
+Predictor,NHANES Variable,Type,Eligibility,Missing Treatment,Group,Rationale
+age_years,RIDAGEYR,Numeric,Adults aged 18+,Retain NaN if present,Demographic,Age-related variation in recorded diabetes diagnosis
+gender,RIAGENDR,Categorical,Adults aged 18+,Retain NaN if present,Demographic,Demographic classification recorded by NHANES
+race_ethnicity_including_asian,RIDRETH3,Categorical,Adults aged 18+,Retain NaN if present,Demographic,Descriptive demographic category; not a biological or causal factor
+education_level_adults,DMDEDUC2,Categorical,Adults aged 20+,Codes 7/9 -> NaN; retain structural missingness,Socioeconomic,Educational attainment; eligibility documented separately
+family_income_poverty_ratio,INDFMPIR,Numeric,Household/family measure for study participants,Retain NaN,Socioeconomic,Socioeconomic context
+body_mass_index,BMXBMI,Numeric,NHANES examination measure,Retain NaN,Anthropometric,Anthropometric measurement
+waist_circumference_cm,BMXWAIST,Numeric,NHANES examination measure,Retain NaN,Anthropometric,Anthropometric measurement
