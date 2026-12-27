@@ -1,0 +1,31 @@
+{
+    "dataset_version": "V2",
+    "dataset_file": "3dataset_combine.csv",
+    "participants": 7876,
+    "predictors": [
+        "age_years",
+        "gender",
+        "race_ethnicity_including_asian",
+        "education_level_adults",
+        "family_income_poverty_ratio",
+        "body_mass_index",
+        "waist_circumference_cm"
+    ],
+    "target": "diabetes_diagnosis",
+    "target_codes": {
+        "1": "Self-reported diagnosed diabetes",
+        "2": "No self-reported diagnosed diabetes"
+    },
+    "education_coding": {
+        "structural_eligibility": "DMDEDUC2 applies to ages 20+",
+        "special_codes_recoded_to_missing": [
+            7,
+            9
+        ],
+        "original_codes_preserved": true,
+        "missing_values_after_recoding": 364
+    },
+    "metadata_file": "education_missingness_metadata_v2.csv",
+    "predictor_dictionary_file": "predictor_dictionary_v2.csv",
+    "downstream_artifacts": "Require V2 regeneration"
+}
